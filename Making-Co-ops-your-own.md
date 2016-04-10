@@ -17,6 +17,10 @@ Open `description.ext` and modify the `default = `entries to whatever floats you
 ### Adding your community's informations and rules
 Open `functions\misc\fn_diary.sqf` and edit the "teamspeak" and "rules" entries.
 
+### Change what players can pick / use.
+Open `functions\misc\fn_VA_filter.sqf` and edit the blacklists, those items won't appear in arsenal. <br/>
+Open `functions\misc\fn_gearLimitations.sqf` edit the class arrays, those items will directly be removed after leaving arsenal / picking that item / closing inventory (in case someone places it in your backpack)
+
 ### Changing the enemies appearing in the mission
 Open `initServer.sqf` and change `derp_airReinforcementVehicle` It needs to be an air vehicle(s), the array also support multiple strings, it'll choose a random one every time a new air reinforcement vehicle is created.
 
