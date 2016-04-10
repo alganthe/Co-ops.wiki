@@ -14,6 +14,9 @@ Now we're ready to modify the mission.
 ### Modifying default parameters
 Open `description.ext` and modify the `default = `entries to whatever floats your boat.
 
+### Adding your community's informations and rules
+Open `functions\misc\fn_diary.sqf` and edit the "teamspeak" and "rules" entries.
+
 ### Changing the enemies appearing in the mission
 Open `initServer.sqf` and change `derp_airReinforcementVehicle` It needs to be an air vehicle(s), the array also support multiple strings, it'll choose a random one every time a new air reinforcement vehicle is created.
 
