@@ -23,3 +23,6 @@ Open all the side missions files  (under `functions\side missions`) and edit the
 
 ### Adding / removing vehicles from the vehicle handler
 Open `initServer.sqf` and go to the bottom of the file, there add or remove the vehicles names and timers or add them.
+
+### Adding / removing side mission rewards
+Side mission rewards are all in an array in `functions\core\smRewards.sqf`, simply edit that array, the number next to the class of the reward is a percentage, 0 being 0% and 10 being 100%.
