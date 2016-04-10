@@ -7,4 +7,4 @@ Welcome to the Co-ops wiki!
 </p>
 
 Check the sidebar for documentation. <br/>
-For more informations about specific functions just check the headers.
+For more information about specific functions just check the headers.
