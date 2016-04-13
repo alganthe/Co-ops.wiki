@@ -7,6 +7,7 @@ Welcome to the Co-ops wiki!
 </p>
 
 ### Preparations for the mission:
+[click me](https://github.com/alganthe/Co-ops/wiki/Mission-requirements)
 
 ### FAQ:
 [click me](https://github.com/alganthe/Co-ops/wiki/FAQ)
