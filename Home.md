@@ -6,5 +6,8 @@
 Welcome to the Co-ops wiki!
 </p>
 
-Check the sidebar for documentation. <br/>
-For more information about specific functions just check the headers.
+### Preparations for the mission:
+
+### FAQ:
+
+### Editing the mission to fit your community's needs:
