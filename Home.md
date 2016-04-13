@@ -10,4 +10,6 @@ Welcome to the Co-ops wiki!
 
 ### FAQ:
 
+
 ### Editing the mission to fit your community's needs:
+[click me](https://github.com/alganthe/Co-ops/wiki/Editing-the-mission-to-fit-your-needs)
