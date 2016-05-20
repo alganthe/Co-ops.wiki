@@ -1,7 +1,3 @@
-## FAQ
-**Q:** The game keep telling my clients that they need CBA, WHYYYYYY? <br/>
-**A:** It's CBA complaining, you should ignore it, CBA isn't required at all clientside.
-
 **Q:** The AI keep kicking our asses, what should we do? <br/>
 **A:** Git gud, reduce the AI skill via mission parameters.
 
