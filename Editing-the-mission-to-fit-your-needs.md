@@ -17,3 +17,6 @@ derp_vehicleHandler_fnc_vehiclePFH syntax:
 vehicleVar = vehicle varName (what you write in the name box in the editor).
 number = respawn timer in seconds.
 ```
+
+### Changing the ts and rules diary entries
+Open functions\misc\fn_diary.sqf and edit the rules and teamspeak entries, you can use the other entries as example, DO NOT modify those other entries.
