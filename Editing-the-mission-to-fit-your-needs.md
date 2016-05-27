@@ -1,26 +1,19 @@
 ## Editing the mission to fit your needs
-
 **Make sure to check from time to time that the mission work properly / you didn't do any typos when doing the following modifications**
 
-### Modifying default parameters
-Open `description.ext` and modify the `default = `entries to whatever floats your boat.
+### Editing the mission settings
+Open description.ext and change the missions parameters to whatever floats your boat.
+Do NOT edit `CfgRemoteExec`.
 
-### Adding your community's informations and rules
-Open `functions\misc\fn_diary.sqf` and edit the "teamspeak" and "rules" entries.
+### Changing the enemies / SM rewards
+Everything you need to know is under defines.hpp
 
-### Change what players can pick / use.
-Open `functions\misc\fn_VA_filter.sqf` and edit the blacklists, those items won't appear in arsenal. <br/>
-Open `functions\misc\fn_gearLimitations.sqf` edit the class arrays, those items will directly be removed after leaving arsenal / picking that item / closing inventory (in case someone places it in your backpack)
+### Changing which vehicles are under the vehicle handler
+Open initServer.sqf and go at the bottom of the file and edit the arrays.
 
-### Changing the enemies appearing in the mission
-Open `initServer.sqf` and change `derp_airReinforcementVehicle` It needs to be an air vehicle(s), the array also support multiple strings, it'll choose a random one every time a new air reinforcement vehicle is created.
-
-Open `functions\core\AI\fn_mainAOSpawnHandler.sqf` and edit the defines and `_AAVehicle`.
-
-Open all the side missions files  (under `functions\side missions`) and edit the vehicles / units being used.
-
-### Adding / removing vehicles from the vehicle handler
-Open `initServer.sqf` and go to the bottom of the file, there add or remove the vehicles names and timers or add them.
-
-### Adding / removing side mission rewards
-Side mission rewards are all in an array in `functions\core\smRewards.sqf`, simply edit that array, the number next to the class of the reward is a percentage, 0 being 0% and 10 being 100%.
+derp_vehicleHandler_fnc_vehiclePFH syntax:
+```
+[ [vehicleVar, number], [vehicleN, N] ] call derp_vehicleHandler_fnc_vehiclePFH;
+vehicleVar = vehicle varName (what you write in the name box in the editor).
+number = respawn timer in seconds.
+```
