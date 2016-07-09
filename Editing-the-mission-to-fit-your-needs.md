@@ -7,5 +7,5 @@ Do NOT edit `CfgRemoteExec`.
 
 For the rest, absolutely everything is under #defines.hpp, follow the instructions in it and you should be all good.
 
-### Changing playable units class
+### Changing playable units classes
 If you wish to do so do not forget to keep the code that are in their init fields, those are used by derp_misc_gearLimitations to check which class the unit is.
